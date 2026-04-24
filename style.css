@@ -1,0 +1,32 @@
+body{margin:0;
+font-family: Arial;
+}
+.header {
+	background-color:#228;
+    color: white;
+    padding:26px;
+    text-align: center;
+}
+.menu {
+	background-color: #444;
+	padding: 15px;
+	text-align: center;
+}
+.menu a {
+	color: black;
+	margin: 15px;
+	text-decoration: none;
+}
+.content {
+	padding: 23px;
+}
+.footer {
+	background-color: #324;
+	color: pink;
+	text-align: center;
+	padding: 12px;
+}
+.content {
+	max-width: 800px;
+	margin: auto;
+}
